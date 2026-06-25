@@ -630,8 +630,57 @@ code { font-family: 'Menlo', monospace; background: #1a1a1a; color: var(--y); fo
   </div>
 </div>
 
-<!-- ══ 8장: 확장 ══ -->
+<!-- ══ 8장: 오늘 발표 후 개선사항 ══ -->
 <div class="slide" id="s8">
+  <div class="bar"></div>
+  <div style="padding-left:16px;">
+    <div class="eyebrow">개선사항</div>
+    <h1>발표 피드백 반영 — <span class="y">오늘 바로 구현</span></h1>
+    <div class="sub" style="color:#555;font-size:14px;margin-bottom:24px;">
+      "AI는 calibration &amp; selection — 비슷한 안들 중 가장 나은 걸 골라내는 것" — 다니엘
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+
+      <div style="background:#181818;border-radius:10px;padding:16px;border-top:3px solid var(--y);">
+        <div style="font-size:11px;color:var(--y);font-weight:700;margin-bottom:10px;">① Gemini 2.5 Pro 업그레이드</div>
+        <div style="font-size:12px;color:#888;margin-bottom:8px;">Flash → Pro 교체</div>
+        <div style="font-size:12px;color:#ccc;line-height:1.6;">뉘앙스가 미묘한 케이스에서 더 깊은 추론. "배송 vs 배달" 같은 선택을 더 잘 판단.</div>
+      </div>
+
+      <div style="background:#181818;border-radius:10px;padding:16px;border-top:3px solid #4973dc;">
+        <div style="font-size:11px;color:#4973dc;font-weight:700;margin-bottom:10px;">② Calibration 모드 재설계</div>
+        <div style="font-size:12px;color:#888;margin-bottom:8px;">정답 1개 → 우선순위 복수 안</div>
+        <div style="font-size:12px;color:#ccc;line-height:1.6;">AI가 여러 후보를 순위와 뉘앙스 설명과 함께 제시. 담당자가 직접 고르는 구조.</div>
+      </div>
+
+      <div style="background:#181818;border-radius:10px;padding:16px;border-top:3px solid #4caf50;">
+        <div style="font-size:11px;color:#4caf50;font-weight:700;margin-bottom:10px;">③ 용어 딕셔너리 자동화</div>
+        <div style="font-size:12px;color:#888;margin-bottom:8px;">피그마 전체 긁어 실제 용어 학습</div>
+        <div style="font-size:12px;color:#ccc;line-height:1.6;">"현재 페이지 스캔" 버튼으로 이 파일에서 실제 쓰이는 용어를 AI 프롬프트에 자동 주입.</div>
+      </div>
+
+      <div style="background:#181818;border-radius:10px;padding:16px;border-top:3px solid #c53650;">
+        <div style="font-size:11px;color:#c53650;font-weight:700;margin-bottom:10px;">④ 적용 후 화면 미리보기</div>
+        <div style="font-size:12px;color:#888;margin-bottom:8px;">글자 수·줄바꿈 실화면에서 확인</div>
+        <div style="font-size:12px;color:#ccc;line-height:1.6;">피그마 반영 직후 해당 프레임을 자동 캡처. 플러그인 안에서 바로 적용 결과 확인.</div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:16px;background:#1a2a1a;border:1px solid #2e4a2e;border-radius:8px;padding:12px 16px;display:flex;gap:20px;align-items:center;">
+      <div style="font-size:11px;color:#4caf50;font-weight:700;">다음 과제</div>
+      <div style="font-size:11px;color:#555;">Gemini 추론 고도화 심화 연구</div>
+      <div style="font-size:11px;color:#555;">·</div>
+      <div style="font-size:11px;color:#555;">용어 딕셔너리 정교화</div>
+      <div style="font-size:11px;color:#555;">·</div>
+      <div style="font-size:11px;color:#555;">Vertex AI 전사 오픈 후 공용 플러그인화</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 9장: 확장 ══ -->
+<div class="slide" id="s9">
   <div class="eyebrow">앞으로</div>
   <h1>화물 버티컬로 <span class="y">확장하려면</span></h1>
   <div class="sub" style="color:#666;font-size:15px;margin-bottom:24px;">퀵 중심으로 만들어진 지금, 화물에 적용하기 위해 바꿔야 할 것</div>
@@ -670,8 +719,8 @@ code { font-family: 'Menlo', monospace; background: #1a1a1a; color: var(--y); fo
 
 </div><!-- /deck -->
 
-<!-- ══ 9장: 부록 ══ -->
-<div class="slide" id="s9" style="background:#0d0d0d;">
+<!-- ══ 10장: 부록 ══ -->
+<div class="slide" id="s10" style="background:#0d0d0d;">
   <div class="eyebrow" style="color:#555;">부록</div>
   <h1 style="font-size:28px;color:#fff;margin-bottom:20px;">마스터 프롬프트 <span style="color:#9999cc;">& 시스템 프롬프트</span></h1>
 
@@ -815,7 +864,7 @@ PC웹: 전문·공식. B2B 중심.
 </div>
 
 <script>
-const IDS = ['s0','s1','s2','s3','s4','s5','s6','s7','s8','s9'];
+const IDS = ['s0','s1','s2','s3','s4','s5','s6','s7','s8','s9','s10'];
 const TOTAL = IDS.length;
 let cur = 0;
 
