@@ -668,13 +668,53 @@ code { font-family: 'Menlo', monospace; background: #1a1a1a; color: var(--y); fo
 
     </div>
 
-    <div style="margin-top:16px;background:#1a2a1a;border:1px solid #2e4a2e;border-radius:8px;padding:12px 16px;display:flex;gap:20px;align-items:center;">
-      <div style="font-size:11px;color:#4caf50;font-weight:700;">다음 과제</div>
-      <div style="font-size:11px;color:#555;">Gemini 추론 고도화 심화 연구</div>
+    <div style="margin-top:16px;background:#2a2416;border:1px solid #4a421e;border-radius:8px;padding:12px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
+      <div style="font-size:11px;color:var(--y);font-weight:700;">공식 가이드 검토 후 추가 반영</div>
+      <div style="font-size:11px;color:#999;">⑤ 공식 카피라이팅 가이드 v1.0 내재화</div>
       <div style="font-size:11px;color:#555;">·</div>
-      <div style="font-size:11px;color:#555;">용어 딕셔너리 정교화</div>
+      <div style="font-size:11px;color:#999;">⑥ 컴플라이언스 리스크 감지(표시광고법·차별·혐오)</div>
       <div style="font-size:11px;color:#555;">·</div>
-      <div style="font-size:11px;color:#555;">Vertex AI 전사 오픈 후 공용 플러그인화</div>
+      <div style="font-size:11px;color:#999;">⑦ 브랜드 표기 코드 보정</div>
+      <div style="font-size:11px;color:#555;">·</div>
+      <div style="font-size:11px;color:#999;">⑧ 카드별 개별 적용</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 검증 성과 ══ -->
+<div class="slide" id="s8b">
+  <div class="bar"></div>
+  <div style="padding-left:16px;">
+    <div class="eyebrow">검증 — 전부 실측</div>
+    <h1>얼마나 <span class="y">나아졌나</span></h1>
+    <div class="sub" style="color:#555;font-size:14px;margin-bottom:24px;">
+      플러그인이 쓰는 실제 Vertex AI Gemini를 동일 호출해 측정 · 재현 스크립트 포함
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:18px;">
+      <div style="background:#181818;border-radius:10px;padding:18px;">
+        <div style="font-size:34px;font-weight:800;color:var(--y);line-height:1;">50→83<span style="font-size:18px;">%</span></div>
+        <div style="font-size:11px;color:#4caf50;font-weight:700;margin-top:6px;">+33%p</div>
+        <div style="font-size:12px;color:#ccc;margin-top:6px;line-height:1.5;">KM 문체·용어 정확도<br>(범용 AI → 도메인 주입)</div>
+      </div>
+      <div style="background:#181818;border-radius:10px;padding:18px;">
+        <div style="font-size:34px;font-weight:800;color:#fff;line-height:1;">6.3<span style="font-size:18px;">초</span></div>
+        <div style="font-size:11px;color:#888;font-weight:700;margin-top:6px;">문구당 0.53초</div>
+        <div style="font-size:12px;color:#ccc;margin-top:6px;line-height:1.5;">화면 1개(문구 12건)<br>일괄 검토 처리</div>
+      </div>
+      <div style="background:#181818;border-radius:10px;padding:18px;">
+        <div style="font-size:34px;font-weight:800;color:#4caf50;line-height:1;">100<span style="font-size:18px;">%</span></div>
+        <div style="font-size:11px;color:#888;font-weight:700;margin-top:6px;">코드 정규화 보장</div>
+        <div style="font-size:12px;color:#ccc;margin-top:6px;line-height:1.5;">브랜드 표기 정확도<br>카카오T → 카카오 T</div>
+      </div>
+    </div>
+
+    <div style="background:#1a2a1a;border:1px solid #2e4a2e;border-radius:8px;padding:14px 16px;">
+      <div style="font-size:11px;color:#4caf50;font-weight:700;margin-bottom:6px;">지식 선순환 — "만들었다"가 아니라 "측정하고 한계를 발견하고 구조로 메운다"</div>
+      <div style="font-size:12px;color:#aaa;line-height:1.6;">
+        측정 중 발견 — 프롬프트에 규칙을 넣어도 브랜드 미세 표기를 LLM이 놓침(3/3) →
+        <span style="color:#fff;">결정론적 코드 정규화</span>로 보완(AI+규칙엔진). 채택·거절 학습이 누적돼 팀 문체로 정교화.
+      </div>
     </div>
   </div>
 </div>
@@ -864,7 +904,7 @@ PC웹: 전문·공식. B2B 중심.
 </div>
 
 <script>
-const IDS = ['s0','s1','s2','s3','s4','s5','s6','s7','s8','s9','s10'];
+const IDS = ['s0','s1','s2','s3','s4','s5','s6','s7','s8','s8b','s9','s10'];
 const TOTAL = IDS.length;
 let cur = 0;
 
